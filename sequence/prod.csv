@@ -1,0 +1,22 @@
+1000,protect,,tf-params/amg-dev
+1000,protect,,tf-params/amg-prod
+
+# Analyse my Golf Dev Account
+1100,protect,,tf-params/amg-dev/account-global/cloudtrail
+1100,protect,,tf-params/amg-dev/account-global/s3/access-log
+1100,protect,,tf-params/amg-dev/account-global/s3/lambda
+2000,protect,,tf-params/amg-dev/beta-vpc
+2500,protect,,tf-params/amg-dev/beta-vpc/vpc-peering
+2500,protect,,tf-params/amg-dev/beta-vpc/secrets
+3000,,,tf-params/amg-dev/beta-vpc/database
+4000,,,tf-params/amg-dev/beta-vpc/application
+
+# Analyse my Golf Prod Account
+1100,protect,,tf-params/amg-prod/account-global/cloudtrail
+1100,protect,,tf-params/amg-prod/account-global/s3/access-log
+1100,protect,,tf-params/amg-prod/account-global/s3/lambda
+2000,protect,,tf-params/amg-prod/prod-vpc
+2500,protect,,tf-params/amg-prod/prod-vpc/vpc-peering
+2500,protect,,tf-params/amg-prod/prod-vpc/secrets
+3000,protect,,tf-params/amg-prod/prod-vpc/database
+4000,protect,,tf-params/amg-prod/prod-vpc/application
